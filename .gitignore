@@ -20,7 +20,7 @@ Thumbs.db
 Keys.json
 
 # Generated outputs
-results/*.png
+results/*.svg
 results/*.json
 results/*.txt
 results/*.csv
