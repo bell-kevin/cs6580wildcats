@@ -1,0 +1,36 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment
+.env
+Keys.json
+
+# Generated outputs
+results/*.png
+results/*.json
+results/*.txt
+results/*.csv
+
+# Ignore all data files locally (protects against large uploads)
+data/raw/*
+data/interim/*
+data/processed/*
+
+# But don't ignore the folders themselves (so the structure stays on GitHub)
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
