@@ -60,9 +60,9 @@ pytest -q
 - Processed dataset: `data/processed/northern_utah_environment_daily.csv`
 - Model metrics: `results/model_metrics.json`
 - Visuals:
-  - `results/target_distribution.png`
-  - `results/correlation_heatmap.png`
-  - `results/feature_importance.png`
+  - `results/target_distribution.svg`
+  - `results/correlation_heatmap.svg`
+  - `results/feature_importance.svg`
 - PostgreSQL tables:
   - `analytics.environment_daily`
   - `analytics.model_metrics`
